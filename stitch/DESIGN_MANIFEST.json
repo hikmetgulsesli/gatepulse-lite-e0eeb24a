@@ -1,0 +1,24 @@
+[
+  {
+    "screenId": "8deaa8e768a54152ae4a5671ba86a2fb",
+    "title": "Gameplay - GatePulse Lite",
+    "htmlFile": "8deaa8e768a54152ae4a5671ba86a2fb.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzM2NjBkY2ZjZTNhZTQ2YjM4Y2ZiYTM4ZGUyMzYxMmZlEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM0NDc0NDg0NzgxMjMyNTM3ODk4&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/gatepulse-lite-e0eeb24a/stitch/8deaa8e768a54152ae4a5671ba86a2fb.html",
+    "surfaceIds": [
+      "SURF_GAMEPLAY"
+    ]
+  },
+  {
+    "screenId": "10b8076e94004ce8ae9d7214680c5c6c",
+    "title": "Game Settings - GatePulse Lite",
+    "htmlFile": "10b8076e94004ce8ae9d7214680c5c6c.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzRlOWI2ZThhYTQ3OTRmYzM5OTllMzYzZDRiOWM4NmI3EgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM0NDc0NDg0NzgxMjMyNTM3ODk4&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/gatepulse-lite-e0eeb24a/stitch/10b8076e94004ce8ae9d7214680c5c6c.html",
+    "surfaceIds": [
+      "SURF_GAME_SETTINGS"
+    ]
+  }
+]

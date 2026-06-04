@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Game Settings - GatePulse Lite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&amp;family=Geist:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#271900",
+                        "tertiary-fixed": "#ffdea8",
+                        "primary-fixed-dim": "#00dbe7",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#004f54",
+                        "surface-container-lowest": "#0e0e13",
+                        "secondary-container": "#ff24e4",
+                        "on-primary-container": "#006a71",
+                        "on-surface-variant": "#b9cacb",
+                        "inverse-on-surface": "#303036",
+                        "error": "#ffb4ab",
+                        "on-error": "#690005",
+                        "primary-container": "#00f2ff",
+                        "secondary-fixed": "#ffd7f0",
+                        "surface-container": "#1f1f25",
+                        "inverse-primary": "#00696f",
+                        "background": "#131318",
+                        "on-secondary-container": "#520049",
+                        "tertiary-fixed-dim": "#ffba20",
+                        "on-secondary": "#5e0053",
+                        "on-tertiary-container": "#7e5900",
+                        "on-secondary-fixed-variant": "#840076",
+                        "inverse-surface": "#e4e1e9",
+                        "surface-bright": "#39383e",
+                        "error-container": "#93000a",
+                        "secondary": "#fface8",
+                        "tertiary": "#fff6ed",
+                        "on-primary": "#00363a",
+                        "surface-dim": "#131318",
+                        "surface-container-high": "#2a292f",
+                        "on-tertiary-fixed-variant": "#5e4200",
+                        "surface-container-low": "#1b1b20",
+                        "on-secondary-fixed": "#3a0033",
+                        "primary-fixed": "#74f5ff",
+                        "surface-variant": "#35343a",
+                        "surface-tint": "#00dbe7",
+                        "on-primary-fixed": "#002022",
+                        "on-tertiary": "#412d00",
+                        "primary": "#e1fdff",
+                        "surface": "#131318",
+                        "secondary-fixed-dim": "#fface8",
+                        "on-background": "#e4e1e9",
+                        "on-surface": "#e4e1e9",
+                        "surface-container-highest": "#35343a",
+                        "outline": "#849495",
+                        "outline-variant": "#3a494b",
+                        "tertiary-container": "#ffd58c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "sm": "12px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "lg": "40px",
+                        "xl": "64px",
+                        "container-max": "1200px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Geist"],
+                        "display-md": ["Sora"],
+                        "body-md": ["Geist"],
+                        "hud-score": ["Sora"],
+                        "display-sm": ["Sora"],
+                        "body-lg": ["Geist"],
+                        "display-lg-mobile": ["Sora"],
+                        "display-lg": ["Sora"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "display-md": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "hud-score": ["20px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-sm": ["24px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "1.1", "fontWeight": "800" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>.bloom-primary {
+    box-shadow: inset 0 0 10px rgba(0, 219, 231, 0.4), 0 0 15px rgba(0, 219, 231, 0.3)
+    }
+.bloom-primary-hover:hover {
+    box-shadow: inset 0 0 15px rgba(0, 219, 231, 0.6), 0 0 25px rgba(0, 219, 231, 0.5);
+    background-color: rgba(0, 219, 231, 0.2)
+    }
+.bloom-secondary {
+    box-shadow: inset 0 0 10px rgba(255, 36, 228, 0.4), 0 0 15px rgba(255, 36, 228, 0.3)
+    }
+.bloom-secondary-hover:hover {
+    box-shadow: inset 0 0 15px rgba(255, 36, 228, 0.6), 0 0 25px rgba(255, 36, 228, 0.5);
+    background-color: rgba(255, 36, 228, 0.2)
+    }
+input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background: #00dbe7;
+    cursor: pointer;
+    box-shadow: 0 0 10px #00dbe7;
+    margin-top: -6px
+    }
+input[type=range]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 4px;
+    cursor: pointer;
+    background: rgba(185, 202, 203, 0.2);
+    border-radius: 2px
+    }
+.bg-gameplay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBxjcvV8QPNgKk0m3sOIXDxjP3CKc_IUx2PkV30u6jtDGNUN2sBv9J16ajuuQQaLnGCANeKakhaxUJSSaC4Cn-iei0uPG6c106T_rVvOvE5T40jh-E6sOJhD-R3pc0g5ckLmdvTDoW1v4TBZFm7scq_fXtgka2k-EzA-GYUNuIsvvcNFkqt6aKyn6L9e_gg0_mYJKExttUs30mTMlo-VU3V7Wn0O24-SDXKe8QkuJVoS4NrDqSksEu6I0W3sFy8eBrfw1Y6Be3KMeo);
+    background-size: cover;
+    background-position: center
+    }</style>
+</head>
+<body class="bg-background text-on-surface h-screen w-screen overflow-hidden flex flex-col font-body-md text-body-md selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+<!-- Blurred Background simulating gameplay -->
+<div class="absolute inset-0 bg-gameplay opacity-40 z-0"></div>
+<div class="absolute inset-0 bg-background/60 backdrop-blur-[4px] z-0"></div>
+<!-- TopAppBar (Suppressed structurally per guidelines, but keeping logo presence for brand anchor) -->
+<header class="absolute top-0 left-0 w-full flex justify-between items-center px-lg py-sm z-10 bg-transparent pointer-events-none">
+<div class="font-display-sm text-display-sm font-black text-primary-fixed-dim drop-shadow-[0_0_10px_rgba(0,219,231,0.8)]">
+            GATEPULSE LITE
+        </div>
+</header>
+<!-- Main Content Area -->
+<main class="relative z-10 flex-1 flex items-center justify-center p-md">
+<!-- Settings Overlay (Centered variant of SideNavBar styling) -->
+<div class="w-full max-w-[500px] bg-surface-container/10 backdrop-blur-xl border border-outline-variant/30 shadow-[0_0_30px_rgba(0,0,0,0.8)] flex flex-col rounded-lg overflow-hidden">
+<!-- Header -->
+<div class="p-md border-b border-outline-variant/30 bg-surface-container/20 flex flex-col items-center justify-center text-center">
+<h1 class="font-display-md text-display-md text-primary-fixed-dim mb-xs drop-shadow-[0_0_8px_rgba(0,219,231,0.5)]">SETTINGS</h1>
+<p class="font-label-caps text-label-caps text-on-surface-variant">CALIBRATE SYSTEM</p>
+</div>
+<!-- Scrollable Content -->
+<div class="p-lg flex flex-col gap-xl overflow-y-auto max-h-[614px] custom-scrollbar">
+<!-- Section 1: Difficulty -->
+<section class="flex flex-col gap-sm">
+<div class="flex items-center gap-xs text-primary-fixed-dim mb-xs">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">tune</span>
+<h2 class="font-label-caps text-label-caps">DIFFICULTY</h2>
+</div>
+<div class="grid grid-cols-3 gap-base bg-surface-container/30 p-xs rounded border border-outline-variant/20">
+<button class="font-label-caps text-label-caps py-sm text-on-surface-variant hover:text-primary-fixed-dim transition-colors rounded">RELAXED</button>
+<button class="font-label-caps text-label-caps py-sm text-background bg-primary-fixed-dim bloom-primary rounded">PULSE</button>
+<button class="font-label-caps text-label-caps py-sm text-on-surface-variant hover:text-secondary-container transition-colors rounded">OVERDRIVE</button>
+</div>
+</section>
+<!-- Section 2: Speed -->
+<section class="flex flex-col gap-sm">
+<div class="flex items-center justify-between text-primary-fixed-dim mb-xs">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">speed</span>
+<h2 class="font-label-caps text-label-caps">SPEED</h2>
+</div>
+<span class="font-hud-score text-hud-score text-primary-fixed-dim">1.2x</span>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-caps text-label-caps text-on-surface-variant">NODE VELOCITY</label>
+<input class="w-full appearance-none bg-transparent" max="100" min="0" type="range" value="60"/>
+</div>
+</section>
+<!-- Section 3: Volume -->
+<section class="flex flex-col gap-sm">
+<div class="flex items-center gap-xs text-primary-fixed-dim mb-xs">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">volume_up</span>
+<h2 class="font-label-caps text-label-caps">VOLUME</h2>
+</div>
+<div class="flex flex-col gap-md">
+<div class="flex flex-col gap-xs">
+<div class="flex justify-between">
+<label class="font-label-caps text-label-caps text-on-surface-variant">SFX</label>
+<span class="font-label-caps text-label-caps text-on-surface-variant">80%</span>
+</div>
+<input class="w-full appearance-none bg-transparent" max="100" min="0" type="range" value="80"/>
+</div>
+<div class="flex flex-col gap-xs">
+<div class="flex justify-between">
+<label class="font-label-caps text-label-caps text-on-surface-variant">MUSIC</label>
+<span class="font-label-caps text-label-caps text-on-surface-variant">40%</span>
+</div>
+<input class="w-full appearance-none bg-transparent" max="100" min="0" type="range" value="40"/>
+</div>
+</div>
+</section>
+<!-- Section 4: Input Help -->
+<section class="flex flex-col gap-sm">
+<div class="flex items-center gap-xs text-primary-fixed-dim mb-xs">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings_suggest</span>
+<h2 class="font-label-caps text-label-caps">INPUT HELP</h2>
+</div>
+<div class="flex gap-md">
+<div class="flex-1 bg-surface-container/20 border border-outline-variant/30 rounded p-sm flex flex-col items-center justify-center gap-xs">
+<div class="px-sm py-xs border border-on-surface-variant rounded text-on-surface-variant font-label-caps text-label-caps">SPACE</div>
+<span class="font-label-caps text-label-caps text-primary-fixed-dim">ROTATE</span>
+</div>
+<div class="flex-1 bg-surface-container/20 border border-outline-variant/30 rounded p-sm flex flex-col items-center justify-center gap-xs">
+<div class="px-sm py-xs border border-on-surface-variant rounded text-on-surface-variant font-label-caps text-label-caps">ESC</div>
+<span class="font-label-caps text-label-caps text-secondary-container">PAUSE</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer Actions -->
+<div class="p-md border-t border-outline-variant/30 bg-surface-container/20 flex gap-md">
+<button class="flex-1 border-2 border-outline-variant text-on-surface-variant font-label-caps text-label-caps py-sm rounded hover:bg-surface-variant/20 transition-colors">
+                    RETURN TO GAME
+                </button>
+<button class="flex-1 border-2 border-primary-fixed-dim text-primary-fixed-dim font-label-caps text-label-caps py-sm rounded bloom-primary-hover transition-all duration-300">
+                    SAVE CONFIG
+                </button>
+</div>
+</div>
+</main>
+</body></html>

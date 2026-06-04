@@ -1,0 +1,532 @@
+{
+  "generatedAt": "2026-06-04T11:14:53.347Z",
+  "screenCount": 2,
+  "screens": {
+    "10b8076e94004ce8ae9d7214680c5c6c": {
+      "screenId": "10b8076e94004ce8ae9d7214680c5c6c",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "absolute",
+            "top-0",
+            "left-0",
+            "w-full",
+            "flex",
+            "justify-between",
+            "items-center",
+            "px-lg",
+            "py-sm",
+            "z-10"
+          ],
+          "childCount": 1
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "relative",
+            "z-10",
+            "flex-1",
+            "flex",
+            "items-center",
+            "justify-center",
+            "p-md"
+          ],
+          "childCount": 25
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "RELAXED",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "py-sm",
+            "text-on-surface-variant",
+            "hover:text-primary-fixed-dim",
+            "transition-colors",
+            "rounded"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "PULSE",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "py-sm",
+            "text-background",
+            "bg-primary-fixed-dim",
+            "bloom-primary",
+            "rounded"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "OVERDRIVE",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "py-sm",
+            "text-on-surface-variant",
+            "hover:text-secondary-container",
+            "transition-colors",
+            "rounded"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "RETURN TO GAME",
+          "classes": [
+            "flex-1",
+            "border-2",
+            "border-outline-variant",
+            "text-on-surface-variant",
+            "font-label-caps",
+            "text-label-caps",
+            "py-sm",
+            "rounded",
+            "hover:bg-surface-variant/20",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SAVE CONFIG",
+          "classes": [
+            "flex-1",
+            "border-2",
+            "border-primary-fixed-dim",
+            "text-primary-fixed-dim",
+            "font-label-caps",
+            "text-label-caps",
+            "py-sm",
+            "rounded",
+            "bloom-primary-hover",
+            "transition-all",
+            "duration-300"
+          ],
+          "icon": null,
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "range",
+          "label": "range",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full",
+            "appearance-none",
+            "bg-transparent"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "tune",
+        "speed",
+        "volume_up",
+        "settings_suggest"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-fixed": "#271900",
+        "tertiary-fixed": "#ffdea8",
+        "primary-fixed-dim": "#00dbe7",
+        "on-error-container": "#ffdad6",
+        "on-primary-fixed-variant": "#004f54",
+        "surface-container-lowest": "#0e0e13",
+        "secondary-container": "#ff24e4",
+        "on-primary-container": "#006a71",
+        "on-surface-variant": "#b9cacb",
+        "inverse-on-surface": "#303036",
+        "error": "#ffb4ab",
+        "on-error": "#690005",
+        "primary-container": "#00f2ff",
+        "secondary-fixed": "#ffd7f0",
+        "surface-container": "#1f1f25",
+        "inverse-primary": "#00696f",
+        "background": "#131318",
+        "on-secondary-container": "#520049",
+        "tertiary-fixed-dim": "#ffba20",
+        "on-secondary": "#5e0053",
+        "on-tertiary-container": "#7e5900",
+        "on-secondary-fixed-variant": "#840076",
+        "inverse-surface": "#e4e1e9",
+        "surface-bright": "#39383e",
+        "error-container": "#93000a",
+        "secondary": "#fface8",
+        "tertiary": "#fff6ed",
+        "on-primary": "#00363a",
+        "surface-dim": "#131318",
+        "surface-container-high": "#2a292f",
+        "on-tertiary-fixed-variant": "#5e4200",
+        "surface-container-low": "#1b1b20",
+        "on-secondary-fixed": "#3a0033",
+        "primary-fixed": "#74f5ff",
+        "surface-variant": "#35343a",
+        "surface-tint": "#00dbe7",
+        "on-primary-fixed": "#002022",
+        "on-tertiary": "#412d00",
+        "primary": "#e1fdff",
+        "surface": "#131318",
+        "secondary-fixed-dim": "#fface8",
+        "on-background": "#e4e1e9",
+        "on-surface": "#e4e1e9",
+        "surface-container-highest": "#35343a",
+        "outline": "#849495",
+        "outline-variant": "#3a494b",
+        "tertiary-container": "#ffd58c"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Sora",
+        "Geist"
+      ],
+      "layoutHints": {
+        "gridCols": 3,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "RELAXED",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "PULSE",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "OVERDRIVE",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "RETURN TO GAME",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SAVE CONFIG",
+          "icon": null,
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "input",
+          "label": "range",
+          "type": "range",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [],
+      "title": "Game Settings - GatePulse Lite"
+    },
+    "8deaa8e768a54152ae4a5671ba86a2fb": {
+      "screenId": "8deaa8e768a54152ae4a5671ba86a2fb",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "absolute",
+            "top-0",
+            "w-full",
+            "flex",
+            "justify-between",
+            "items-center",
+            "px-lg",
+            "py-sm",
+            "bg-transparent",
+            "z-50"
+          ],
+          "childCount": 9
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "absolute",
+            "inset-0",
+            "flex",
+            "items-center",
+            "justify-center",
+            "z-10"
+          ],
+          "childCount": 9
+        },
+        {
+          "tag": "footer",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "bottom-0",
+            "left-0",
+            "w-full",
+            "flex",
+            "justify-center",
+            "gap-xl",
+            "pb-lg",
+            "pointer-events-none",
+            "z-50"
+          ],
+          "childCount": 3
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "pause",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary-container",
+            "transition-all",
+            "duration-300",
+            "scale-105",
+            "transition-transform"
+          ],
+          "icon": "pause",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "info",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary-container",
+            "transition-all",
+            "duration-300",
+            "scale-105",
+            "transition-transform"
+          ],
+          "icon": "info",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/about",
+          "expectedRoute": "/about",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "START GAME",
+          "classes": [
+            "px-xl",
+            "py-md",
+            "border-[2px]",
+            "border-primary-fixed-dim",
+            "text-primary-fixed-dim",
+            "font-display-md",
+            "text-display-md",
+            "rounded-lg",
+            "hover:bg-primary-fixed-dim/20",
+            "transition-all",
+            "duration-300",
+            "hover:shadow-[inset_0_0_15px_rgba(0,219,231,0.8),0_0_30px_rgba(0,219,231,0.5)]",
+            "group",
+            "relative",
+            "overflow-hidden"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SPACE: ROTATE",
+          "classes": [],
+          "icon": "keyboard_voice",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "ESC: PAUSE",
+          "classes": [],
+          "icon": "pause_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "R: RESTART",
+          "classes": [],
+          "icon": "refresh",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "pause",
+        "info",
+        "keyboard_voice",
+        "pause_circle",
+        "refresh"
+      ],
+      "images": [],
+      "cssVars": {
+        "--tx": "-150px",
+        "--ty": "100px"
+      },
+      "colorPalette": {
+        "on-tertiary-fixed": "#271900",
+        "tertiary-fixed": "#ffdea8",
+        "primary-fixed-dim": "#00dbe7",
+        "on-error-container": "#ffdad6",
+        "on-primary-fixed-variant": "#004f54",
+        "surface-container-lowest": "#0e0e13",
+        "secondary-container": "#ff24e4",
+        "on-primary-container": "#006a71",
+        "on-surface-variant": "#b9cacb",
+        "inverse-on-surface": "#303036",
+        "error": "#ffb4ab",
+        "on-error": "#690005",
+        "primary-container": "#00f2ff",
+        "secondary-fixed": "#ffd7f0",
+        "surface-container": "#1f1f25",
+        "inverse-primary": "#00696f",
+        "background": "#131318",
+        "on-secondary-container": "#520049",
+        "tertiary-fixed-dim": "#ffba20",
+        "on-secondary": "#5e0053",
+        "on-tertiary-container": "#7e5900",
+        "on-secondary-fixed-variant": "#840076",
+        "inverse-surface": "#e4e1e9",
+        "surface-bright": "#39383e",
+        "error-container": "#93000a",
+        "secondary": "#fface8",
+        "tertiary": "#fff6ed",
+        "on-primary": "#00363a",
+        "surface-dim": "#131318",
+        "surface-container-high": "#2a292f",
+        "on-tertiary-fixed-variant": "#5e4200",
+        "surface-container-low": "#1b1b20",
+        "on-secondary-fixed": "#3a0033",
+        "primary-fixed": "#74f5ff",
+        "surface-variant": "#35343a",
+        "surface-tint": "#00dbe7",
+        "on-primary-fixed": "#002022",
+        "on-tertiary": "#412d00",
+        "primary": "#e1fdff",
+        "surface": "#131318",
+        "secondary-fixed-dim": "#fface8",
+        "on-background": "#e4e1e9",
+        "on-surface": "#e4e1e9",
+        "surface-container-highest": "#35343a",
+        "outline": "#849495",
+        "outline-variant": "#3a494b",
+        "tertiary-container": "#ffd58c"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Geist",
+        "Sora"
+      ],
+      "layoutHints": {},
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "pause",
+          "icon": "pause",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "info",
+          "icon": "info",
+          "action": "navigate",
+          "route": "/about",
+          "expectedBehavior": "navigate:/about"
+        },
+        {
+          "kind": "button",
+          "label": "START GAME",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "SPACE: ROTATE",
+          "icon": "keyboard_voice",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "ESC: PAUSE",
+          "icon": "pause_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "R: RESTART",
+          "icon": "refresh",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "SPACE: ROTATE",
+          "icon": "keyboard_voice",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "ESC: PAUSE",
+          "icon": "pause_circle",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "R: RESTART",
+          "icon": "refresh",
+          "active": false
+        }
+      ],
+      "title": "Gameplay - GatePulse Lite"
+    }
+  }
+}

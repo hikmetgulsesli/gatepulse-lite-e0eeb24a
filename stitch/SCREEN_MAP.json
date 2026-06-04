@@ -1,0 +1,20 @@
+[
+  {
+    "screenId": "8deaa8e768a54152ae4a5671ba86a2fb",
+    "name": "Gameplay - GatePulse Lite",
+    "type": "game",
+    "description": "Gameplay - GatePulse Lite screen",
+    "surfaceIds": [
+      "SURF_GAMEPLAY"
+    ]
+  },
+  {
+    "screenId": "10b8076e94004ce8ae9d7214680c5c6c",
+    "name": "Game Settings - GatePulse Lite",
+    "type": "settings",
+    "description": "Game Settings - GatePulse Lite screen",
+    "surfaceIds": [
+      "SURF_GAME_SETTINGS"
+    ]
+  }
+]
